@@ -1,482 +1,339 @@
-# 🚀 JOBPILOT AI
+::: {align="center"}
+# JOBPILOT AI
 
-### Your Local AI-Powered Career & Job Application Assistant
+### Your Personal AI Career Agent
 
-\<p align="center">
-&#x20; \<strong>Discover opportunities. Understand requirements. Optimize your resume. Take control of your career.\</strong>
-\</p>
+**Discover opportunities. Understand requirements. Prepare better
+applications. Stay in control.**
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-blue?logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/AI-Qwen3--4B-purple](https://img.shields.io/badge/AI-Qwen3--4B-purple)" alt="Qwen3"/>
-&#x20; \<img src="[https://img.shields.io/badge/Runtime-Ollama-black?logo=ollama](https://img.shields.io/badge/Runtime-Ollama-black?logo=ollama)" alt="Ollama"/>
-&#x20; \<img src="[https://img.shields.io/badge/GUI-PySide6-green](https://img.shields.io/badge/GUI-PySide6-green)" alt="PySide6"/>
-&#x20; \<img src="[https://img.shields.io/badge/Database-SQLite-lightgrey?logo=sqlite](https://img.shields.io/badge/Database-SQLite-lightgrey?logo=sqlite)" alt="SQLite"/>
-&#x20; \<img src="[https://img.shields.io/badge/Cost-Free-brightgreen](https://img.shields.io/badge/Cost-Free-brightgreen)" alt="Free"/>
-&#x20; \<img src="[https://img.shields.io/badge/Hosting-Local--Only-blue](https://img.shields.io/badge/Hosting-Local--Only-blue)" alt="Local Only"/>
-\</p>
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Ollama](https://img.shields.io/badge/AI-Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/)
+[![Qwen3](https://img.shields.io/badge/Model-Qwen3--4B-6E56CF?style=for-the-badge)](https://ollama.com/library/qwen3)
+[![PySide6](https://img.shields.io/badge/Desktop-PySide6-41CD52?style=for-the-badge)](https://doc.qt.io/qtforpython-6/)
+[![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 
----
+**Local-first · Privacy-conscious · Human-approved · Designed for ₹0 AI
+API spend**
+:::
 
-## 💡 What is JOBPILOT AI?
+------------------------------------------------------------------------
 
-**JOBPILOT AI** is a privacy-first, locally running AI-powered job discovery and career automation platform designed to help students, fresh graduates, and software engineers discover relevant opportunities and manage their job application journey.
+## The vision
 
-Finding a suitable job is not difficult because opportunities don't exist. It is difficult because opportunities are scattered across numerous job portals, eligibility requirements differ, resumes need to be tailored, and application tracking becomes increasingly time-consuming.
+Job searching is fragmented. Opportunities are spread across job boards
+and company career pages. Eligibility rules vary. Every job description
+takes time to evaluate, and tailoring and tracking applications can
+become a second job.
 
-JOBPILOT AI aims to bring this entire workflow into one intelligent desktop application.
+**JOBPILOT AI is being built to bring that workflow into one desktop
+application.**
 
-Powered by **Qwen3-4B through Ollama**, JOBPILOT AI is designed to operate directly on your personal computer without depending on paid AI APIs, cloud-hosted inference, or expensive infrastructure.
+It uses a locally running language model through Ollama to help
+candidates discover relevant software roles, understand job
+requirements, compare them with a candidate profile, prepare
+job-specific resume drafts, and manage applications with explicit human
+approval.
 
-The goal is simple:
+> **The principle:** automate repetitive work, explain the decisions,
+> and leave the final application decision with the candidate.
 
-> Build your own personal AI career agent that discovers opportunities, understands job requirements, prepares tailored applications, and keeps you informed — while you remain in control.
+## The workflow
 
-## 🎯 The Problem We're Solving
+  -----------------------------------------------------------------------
+  Step                                What JOBPILOT AI is designed to do
+  ----------------------------------- -----------------------------------
+  **01 --- Discover**                 Find relevant roles from supported
+                                      job sources
 
-Traditional job searching involves several repetitive activities:
+  **02 --- Understand**               Extract responsibilities, skills
+                                      and eligibility requirements
 
-- Searching multiple job portals every day.
-- Finding opportunities matching your skills and eligibility.
-- Reading lengthy job descriptions.
-- Comparing requirements against your existing resume.
-- Rewriting resumes for individual opportunities.
-- Checking ATS-related keyword alignment.
-- Tracking applications and deadlines.
-- Researching salary expectations.
-- Preparing for interviews based on individual job descriptions.
+  **03 --- Match**                    Compare a job description with the
+                                      candidate profile and explain gaps
 
-Doing all of this manually for 10–15 opportunities every day is exhausting.
+  **04 --- Prepare**                  Create a tailored resume draft
+                                      using verified candidate
+                                      information
 
-**JOBPILOT AI aims to automate the repetitive work and make the job search process more intelligent, organized, and efficient.**
+  **05 --- Review**                   Let the candidate inspect the job,
+                                      resume and application details
 
----
+  **06 --- Apply**                    Proceed only after explicit
+                                      approval and through permitted
+                                      methods
 
-## ✨ Core Features
+  **07 --- Track**                    Save application status and prepare
+                                      useful career reports
+  -----------------------------------------------------------------------
 
-The following describes the complete project vision. Features are being implemented incrementally.
+## Product capabilities
 
-### 🔎 1. Intelligent Job Discovery
+The following is the intended product scope. Capabilities are being
+implemented incrementally; see the status table below.
 
-Discover relevant opportunities from supported job portals and public job listings.
+### 🔎 Intelligent job discovery
 
-Planned capabilities:
+-   Search supported Indian job sources and public listings.
+-   Find software engineering internships, graduate roles and
+    entry-level positions.
+-   Explore eligible international remote opportunities.
+-   Filter by role, skills, location, work mode and graduation year.
+-   Normalize listings and identify duplicates.
 
-- Search Indian job opportunities.
-- Discover international remote opportunities.
-- Find Software Development Engineer (SDE) positions.
-- Discover software engineering internships.
-- Find graduate and entry-level opportunities.
-- Filter by graduation year and eligibility.
-- Filter by skills, technologies, location, and work mode.
-- Identify duplicate job listings.
-- Store discovered opportunities locally.
+### 🧠 Local AI job analysis
 
-### 🧠 2. Local AI-Powered Job Matching
+-   Parse job descriptions into structured requirements.
+-   Identify required and preferred skills.
+-   Check education, graduation-year and experience requirements.
+-   Compare role requirements with a candidate profile.
+-   Explain strengths, missing skills and eligibility concerns.
 
-Use Qwen3-4B to understand job descriptions and compare them against the candidate's profile.
+### 📄 Resume tailoring with integrity
 
-The matching engine will evaluate:
+-   Use an original PDF resume as the source document.
+-   Suggest job-relevant wording and content ordering.
+-   Preserve factual claims and original hyperlinks.
+-   Never invent experience, qualifications, certifications or
+    achievements.
+-   Generate a separate job-specific resume draft and validate the
+    output.
 
-- Technical skills.
-- Programming languages.
-- Frameworks and technologies.
-- Education requirements.
-- Graduation year eligibility.
-- Experience requirements.
-- Relevant projects.
-- Role responsibilities.
-- Required and preferred qualifications.
+The original resume should remain untouched. Resume-match scores, when
+implemented, will be estimates for prioritization---not guarantees of
+ATS performance or selection.
 
-Each opportunity will receive a job-match score with an explanation of matching and missing requirements.
+### ✅ Human-approved applications
 
-*Note: Matching scores are estimates for prioritization, not guarantees of ATS results or selection.*
+-   Prepare application details for review.
+-   Show the job description and tailored resume before submission.
+-   Require explicit user approval for every application.
+-   Record the outcome in the application tracker.
+-   Respect website access restrictions and platform terms.
 
-### 📄 3. Intelligent Resume Tailoring
+### 📬 Career briefings and preparation
 
-Upload your original resume in PDF format.
+-   Summarize discovered opportunities and application status.
+-   Include salary information when reliable sources provide it.
+-   Suggest role-specific skills and interview topics to study.
+-   Prepare negotiation talking points based on available evidence.
+-   Send daily reports through Gmail (planned).
 
-JOBPILOT AI will analyze the job description and prepare a tailored resume version for that specific opportunity.
+## Architecture
 
-Planned capabilities:
+JOBPILOT AI is designed as a modular, local-first desktop application.
+The Python application coordinates the workflow, while Ollama serves the
+language model locally.
 
-- Extract resume content.
-- Analyze job-specific keywords.
-- Identify relevant existing experience and projects.
-- Improve bullet-point relevance.
-- Optimize technical skill presentation.
-- Improve ATS readability.
-- Generate job-specific resume versions.
-- Export the tailored resume as PDF.
-
-**Resume integrity is a core requirement.**
-
-The system must preserve existing factual information and all original hyperlinks. It must never invent qualifications, experience, certifications, or achievements.
-
-The original resume will remain untouched.
-
-### 📊 4. ATS-Oriented Resume Analysis
-
-Evaluate resume alignment against individual job descriptions.
-
-The analysis will include:
-
-- Keyword coverage.
-- Required skill alignment.
-- Missing technical keywords.
-- Relevant experience alignment.
-- Education and eligibility compatibility.
-- Resume structure and readability.
-- Improvement recommendations.
-
-The objective is to identify opportunities for improvement rather than promise a particular ATS score.
-
-### 🤖 5. Approval-Based Application Automation
-
-JOBPILOT AI is designed around a human-in-the-loop application workflow.
-
-Instead of blindly applying to every available opportunity, the agent will:
-
-1. Discover a relevant job.
-2. Extract and analyze its description.
-3. Check candidate eligibility.
-4. Calculate job-match scores.
-5. Prepare a tailored resume.
-6. Generate application information.
-7. Present the complete application for review.
-8. Wait for explicit user approval.
-9. Proceed with the supported application workflow.
-10. Record the application status.
-
-**No application should be submitted without explicit user approval.**
-
-The system will respect website access restrictions, supported application methods, and applicable platform terms.
-
-### 📧 6. Gmail Integration & Daily Reports
-
-Connect Gmail to deliver personalized career updates.
-
-Planned email reports:
-
-- Newly discovered opportunities.
-- Job descriptions and application links.
-- Company and position information.
-- Resume-match summaries.
-- Application approval requests.
-- Application submission confirmations.
-- Salary research and negotiation preparation.
-- Skills to study for individual roles.
-- Interview preparation recommendations.
-
-The objective is to provide a useful daily career briefing rather than overwhelming the user with notifications.
-
-### 💰 7. Salary Research & Negotiation Assistant
-
-For relevant opportunities, the system will help research available compensation information.
-
-Planned capabilities:
-
-- Identify published salary ranges.
-- Research comparable positions.
-- Summarize compensation information.
-- Prepare negotiation talking points.
-- Suggest questions to ask recruiters.
-- Highlight missing compensation information.
-
-Recommendations will distinguish verified salary information from estimates.
-
-### 📚 8. Personalized Learning Recommendations
-
-Every job opportunity can become a learning opportunity.
-
-Based on the job description and candidate profile, JOBPILOT AI will identify:
-
-- Skills already demonstrated.
-- Required skills that need improvement.
-- Technologies worth prioritizing.
-- Relevant DSA topics.
-- System design preparation requirements.
-- Potential interview questions.
-- A role-specific preparation roadmap.
-
-The goal is to help candidates prepare strategically instead of studying every technology without direction.
-
----
-
-## 🏗️ System Architecture
-
-JOBPILOT AI follows a modular, local-first architecture.
-
-```mermaid
+``` mermaid
 flowchart TD
-    A[PySide6 Desktop Application] --> B[Agent Controller]
-    B --> C[Job Discovery Engine]
-    B --> D[Local AI Engine]
-    B --> E[Resume Engine]
-    B --> F[Application Manager]
-
-    C --> G[Supported Job Sources]
-    G --> H[Job Normalization]
-    H --> I[Duplicate Detection]
-
-    D --> J[Ollama]
-    J --> K[Qwen3-4B]
-
-    I --> L[Job Matching]
-    E --> M[PDF Resume Analysis]
-    L --> N[Candidate Profile Matching]
-    M --> N
-
-    N --> O[Human Approval]
-    O --> F
-
-    F --> P[Application Tracking]
-    F --> Q[Gmail Notifications]
-
-    P --> R[SQLite Database]
-    Q --> S[Daily Career Reports]
+    UI[PySide6 Desktop UI] --> CORE[Application Core]
+    CORE --> DISC[Job Discovery]
+    CORE --> AI[Local AI Service]
+    CORE --> RES[Resume Pipeline]
+    CORE --> APPROVE[Human Approval]
+    DISC --> NORMALIZE[Normalize and Deduplicate]
+    NORMALIZE --> MATCH[Eligibility and Job Matching]
+    AI --> OLLAMA[Ollama Runtime]
+    OLLAMA --> QWEN[Qwen3-4B]
+    MATCH --> RES
+    RES --> VALIDATE[Resume Integrity Checks]
+    VALIDATE --> APPROVE
+    APPROVE --> APPLY[Permitted Application Workflow]
+    APPLY --> TRACK[Application Tracking]
+    TRACK --> DB[(SQLite)]
+    TRACK --> MAIL[Gmail Reports - Planned]
 ```
 
-### Architectural Components
+### Technology choices
 
-| Component            | Responsibility                     |
-| -------------------- | ---------------------------------- |
-| Desktop Interface    | Application controls and dashboard |
-| Agent Controller     | Coordinates background tasks       |
-| Job Discovery Engine | Retrieves supported job listings   |
-| AI Engine            | Local reasoning and job analysis   |
-| Matching Engine      | Candidate-job compatibility        |
-| Resume Engine        | PDF extraction and tailoring       |
-| Application Manager  | Approval and application tracking  |
-| Email Service        | Gmail notifications                |
-| Database Layer       | Persistent local storage           |
+  Technology    Role
+  ------------- ------------------------------------
+  Python 3.12   Core application and orchestration
+  PySide6       Desktop interface
+  Ollama        Local LLM runtime
+  Qwen3-4B      Main local language model
+  HTTPX         HTTP communication
+  Pydantic      Structured data validation
+  SQLAlchemy    Database ORM (planned integration)
+  SQLite        Local persistence (next milestone)
+  PyMuPDF       PDF extraction (planned)
+  Gmail API     Email reporting (planned)
 
----
+## Local-first by design
 
-## 🛠️ Technology Stack
+-   **Local inference:** prompts sent to the configured Ollama instance
+    are processed on the user's machine.
+-   **Local candidate data:** the intended design keeps profiles,
+    resumes, generated documents and application history locally.
+-   **No paid AI API dependency:** the target architecture uses a
+    locally running model rather than paid hosted LLM APIs.
+-   **Internet is still required for connected features:** job discovery
+    and Gmail reporting communicate with external services when enabled.
+-   **Human control:** applications are not submitted without explicit
+    approval.
+-   **Platform-aware automation:** public visibility of a job listing
+    does not imply permission to scrape a website or automate its
+    application process.
 
-| Technology       | Purpose                     |
-| ---------------- | --------------------------- |
-| Python 3.12      | Core application            |
-| PySide6          | Desktop GUI                 |
-| Ollama           | Local LLM runtime           |
-| Qwen3-4B         | Main AI model               |
-| HTTPX            | API communication           |
-| Pydantic         | Data validation             |
-| SQLAlchemy       | Database ORM                |
-| SQLite           | Local database              |
-| Nomic Embed Text | Planned semantic embeddings |
-| PyMuPDF          | Planned PDF extraction      |
-| Gmail API        | Planned email integration   |
+"Local-first" does not mean every network interaction is local. External
+integrations will be opt-in and documented.
 
-### Hardware Target
+## Current development status
 
-The initial development target is a Windows desktop with:
+This repository is an early prototype. The working foundation is
+intentionally small.
 
-- NVIDIA RTX 3050 4GB VRAM.
-- 16GB system RAM.
-- Local Ollama installation.
-- Qwen3-4B model.
+  Capability                             Status
+  -------------------------------------- -------------------
+  Python 3.12 project environment        ✅ Working
+  Ollama connectivity                    ✅ Working
+  Qwen3-4B local inference               ✅ Tested
+  Initial PySide6 desktop window         ✅ Working
+  Background inference worker            ✅ Prototype
+  SQLite persistence layer               🧭 Next milestone
+  Candidate profile management           Planned
+  Job-source connectors                  Planned
+  Eligibility and job-match analysis     Planned
+  PDF resume extraction and generation   Planned
+  Hyperlink-preservation validation      Planned
+  Approval and application tracking      Planned
+  Gmail reports                          Planned
 
-The model can use GPU acceleration alongside CPU offloading when GPU memory is insufficient.
+## Roadmap
 
-The architecture is designed to be lightweight and avoid unnecessary cloud infrastructure.
+-   [x] Python environment and project foundation
+-   [x] Local Ollama and Qwen3-4B integration
+-   [x] Initial PySide6 desktop interface
+-   [ ] SQLite database and persistent settings
+-   [ ] Candidate profile and configurable search filters
+-   [ ] Job discovery connectors and normalized listings
+-   [ ] Job-description analysis and eligibility checks
+-   [ ] Job-match explanations and scoring
+-   [ ] PDF resume pipeline and integrity validation
+-   [ ] Human-approved application workflow
+-   [ ] Gmail reporting and career preparation insights
+-   [ ] Testing, security hardening and packaging
 
----
-
-## 🔐 Privacy-First & Local-First Design
-
-Privacy is one of the fundamental design principles of JOBPILOT AI.
-
-The project aims to:
-
-- Run AI inference locally through Ollama.
-- Store candidate information locally.
-- Keep original resumes on the user's computer.
-- Avoid paid third-party AI APIs.
-- Keep application history in a local database.
-- Protect credentials using environment-based configuration.
-- Require explicit approval before job applications.
-- Keep sensitive files outside version control.
-
-**Local AI inference does not automatically make every external interaction private.**
-
-Job discovery and Gmail integration may communicate with external services when enabled. Their permissions, data handling, and authentication will be handled explicitly.
-
----
-
-## 📂 Project Structure
-
-```text
-JOBPILOT-AI/
-│
-├── config/
-│
-├── data/                       # Local application data
-│
-├── logs/                       # Application logs
-│
-├── reports/                    # Generated reports
-│
-├── src/
-│   └── jobpilot/
-│       ├── __init__.py
-│       │
-│       ├── ai/
-│       │   ├── __init__.py
-│       │   └── ollama_client.py
-│       │
-│       ├── desktop/
-│       │   ├── __init__.py
-│       │   └── window.py
-│       │
-│       └── main.py
-│
-├── tests/
-│
-├── .gitignore
-├── requirements.txt
-└── README.md
-```
-
-The architecture will expand as individual modules are implemented.
-
----
-
-## 🚀 Getting Started
+## Run locally
 
 ### Prerequisites
 
-- Windows 10/11.
-- Python 3.12.
-- Git.
-- Ollama.
-- Qwen3-4B model.
+-   Windows 10/11
+-   Python 3.12
+-   Git
+-   [Ollama for Windows](https://ollama.com/download)
 
 ### 1. Clone the repository
 
-```bash
+``` powershell
 git clone https://github.com/Drjaickal/JOBPILOT-AI.git
-
 cd JOBPILOT-AI
 ```
 
-### 2. Create a virtual environment
+### 2. Create and activate a virtual environment
 
-```powershell
+``` powershell
 py -3.12 -m venv .venv
-
 .\.venv\Scripts\Activate.ps1
 ```
 
 ### 3. Install dependencies
 
-```powershell
+``` powershell
 python -m pip install --upgrade pip
-
 python -m pip install -r requirements.txt
 ```
 
-### 4. Download the local model
+### 4. Pull the model
 
-```powershell
+``` powershell
 ollama pull qwen3:4b
 ```
 
-### 5. Start Ollama
+Ollama normally runs as a background service on Windows. If it is not
+already running, start it in a separate terminal:
 
-Ollama normally runs as a background service on Windows.
-
-If it is not already running:
-
-```powershell
+``` powershell
 ollama serve
 ```
 
-### 6. Launch JOBPILOT AI
+### 5. Launch the desktop application
 
-```powershell
+From the repository root, with the virtual environment active:
+
+``` powershell
 $env:PYTHONPATH = "$PWD\src"
-
 python -m jobpilot.main
 ```
 
-The desktop application should connect to the local Ollama server at:
+The prototype connects to Ollama at `http://127.0.0.1:11434`.
 
-```text
-http://127.0.0.1:11434
+## Hardware target
+
+The first development machine has:
+
+-   NVIDIA GeForce RTX 3050 with 4 GB VRAM
+-   16 GB system RAM
+-   Windows 11
+-   Qwen3-4B through Ollama
+
+The model may use both GPU and system memory. Performance depends on
+available VRAM, context length, other running applications and Ollama's
+runtime configuration. The design favors lightweight, sequential
+inference rather than loading multiple models concurrently.
+
+## Repository structure
+
+``` text
+JOBPILOT-AI/
+├── config/
+├── data/                   # Local-only data (gitignored)
+├── logs/                   # Local-only logs (gitignored)
+├── reports/                # Local-only reports (gitignored)
+├── src/
+│   └── jobpilot/
+│       ├── ai/
+│       │   └── ollama_client.py
+│       ├── desktop/
+│       │   └── window.py
+│       └── main.py
+├── tests/
+├── .gitignore
+├── requirements.txt
+└── README.md
 ```
 
----
+The structure will expand as database, discovery, resume and application
+modules are implemented.
 
-## 🗺️ Development Roadmap
+## Developer
 
-JOBPILOT AI is being developed incrementally.
+::: {align="center"}
+### Avijit Acharya
 
-| Phase     | Milestone                                      | Status      |
-| --------- | ---------------------------------------------- | ----------- |
-| Phase 1.1 | Python environment and project foundation      | ✅ Completed |
-| Phase 1.2 | Local Ollama and Qwen3-4B integration          | ✅ Completed |
-| Phase 1.3 | Initial PySide6 desktop interface              | ✅ Completed |
-| Phase 1.4 | SQLite database foundation                     | 🔜 Next     |
-| Phase 1.5 | Candidate profile management                   | Planned     |
-| Phase 2   | Job discovery engine                           | Planned     |
-| Phase 3   | Job matching and eligibility analysis          | Planned     |
-| Phase 4   | PDF resume analysis and tailoring              | Planned     |
-| Phase 5   | ATS-oriented evaluation                        | Planned     |
-| Phase 6   | Human-approved application workflow            | Planned     |
-| Phase 7   | Gmail integration and daily reports            | Planned     |
-| Phase 8   | Salary research and learning recommendations   | Planned     |
-| Phase 9   | Testing, security and performance optimization | Planned     |
+Computer Science & Engineering · Software Development · AI / GenAI · RAG
+· Cloud & DevOps
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-Drjaickal-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Drjaickal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Avijit_Acharya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avijit-acharya-532a76209/)
+:::
 
-## 🎯 Project Philosophy
+## Contributing
 
-JOBPILOT AI is built around five principles:
+Ideas, bug reports and contributions are welcome. The project is
+evolving, so opening an issue to discuss a substantial change before
+submitting a pull request is appreciated.
 
-1. **Local First:** AI inference should run on the user's own hardware.
-2. **Privacy First:** Personal information and resumes deserve protection.
-3. **Human in Control:** The user approves applications before submission.
-4. **Open Source:** Prefer free and open-source technologies.
-5. **Practical AI:** Automate repetitive work while keeping decisions transparent.
+## License
 
-This is not intended to be another chatbot that simply recommends jobs.
+No license has been selected yet. Until one is added, the repository
+should be treated as **all rights reserved**. Public visibility alone
+does not grant permission to reuse, modify or redistribute the code.
 
-It is intended to become a personal AI career operating system.
+------------------------------------------------------------------------
 
----
+::: {align="center"}
+**Built with care by Avijit Acharya.**
 
-## 👨‍💻 Developer
-
-**Avijit Acharya**
-
-Computer Science & Engineering Student | Software Development | AI & GenAI | RAG | Cloud & DevOps
-
-\<p>   \<a href="[https://github.com/Drjaickal](https://github.com/Drjaickal)">     \<img src="[https://img.shields.io/badge/GitHub-Drjaickal-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Drjaickal-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/avijit-acharya-532a76209/](https://www.linkedin.com/in/avijit-acharya-532a76209/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Avijit%20Acharya-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Avijit%20Acharya-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a> \</p>
-
-**GitHub:** [https://github.com/Drjaickal](https://github.com/Drjaickal)
-
-**LinkedIn:** [https://www.linkedin.com/in/avijit-acharya-532a76209/](https://www.linkedin.com/in/avijit-acharya-532a76209/)
-
----
-
-## 🤝 Contributions
-
-Contributions, ideas, bug reports, and suggestions are welcome.
-
-If you are interested in local AI, intelligent automation, job discovery, or open-source career tools, feel free to explore the project and contribute.
-
----
-
-## 📜 License
-
-License not yet selected. Licensing will be added in a future development milestone.
-
----
-
-\<p align="center">
-&#x20; \<strong>Built with ❤️ by Avijit Acharya\</strong>
-&#x20; \<br/>
-&#x20; \<em>Making job searching smarter, more private, and more accessible.\</em>
-\</p>
+*Make the job search more focused. Keep the candidate in control.*
+:::
