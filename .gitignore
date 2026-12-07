@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Personal data and local database
+data/
+logs/
+reports/
+*.db
+*.sqlite
+*.sqlite3
+
+# Personal resumes
+*.pdf
+*.docx
+
+# IDE
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.spec
