@@ -1,5 +1,3 @@
-
-
 from PySide6.QtCore import QThread, Signal, Qt
 from PySide6.QtWidgets import (
     QMainWindow,
@@ -18,6 +16,9 @@ from jobpilot.desktop.dashboard import DashboardShell
 from jobpilot.desktop.overview_page import OverviewPage
 from jobpilot.desktop.profile_page import ProfilePage
 from jobpilot.desktop.github_projects_page import GitHubProjectsPage
+from jobpilot.desktop.update_page import UpdatePage
+from jobpilot.desktop.job_discovery_page import JobDiscoveryPage
+from jobpilot.desktop.applications_page import ApplicationsPage
 
 class AIWorker(QThread):
     finished_result = Signal(str)
@@ -161,22 +162,16 @@ class JobPilotWindow(QMainWindow):
             self.profile_page,
         )
 
+        self.job_discovery_page = JobDiscoveryPage()
         self.dashboard.add_page(
             "Job Discovery",
-            PlaceholderPage(
-                "Job Discovery",
-                "Search and organize internship, graduate "
-                "and full-time opportunities.",
-            ),
+            self.job_discovery_page,
         )
 
+        self.applications_page = ApplicationsPage()
         self.dashboard.add_page(
             "Applications",
-            PlaceholderPage(
-                "Applications Tracker",
-                "Track saved jobs, pending approvals, applications "
-                "and interview progress.",
-            ),
+            self.applications_page,
         )
 
         self.dashboard.add_page(
@@ -196,13 +191,12 @@ class JobPilotWindow(QMainWindow):
             self.ai_page,
         )
 
+        # Settings now hosts the manual stable-release update checker.
+        self.update_page = UpdatePage()
+
         self.dashboard.add_page(
             "Settings",
-            PlaceholderPage(
-                "Settings",
-                "Configure Ollama, model preferences, "
-                "database and notifications.",
-            ),
+            self.update_page,
         )
 
     def connect_signals(self):

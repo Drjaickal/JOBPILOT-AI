@@ -1,7 +1,12 @@
 
 import pytest
 
-from jobpilot.database import SessionLocal
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker
+from sqlalchemy.pool import StaticPool
+
+from jobpilot.database.base import Base
+from jobpilot.database import models  # Ensure all models are registered
 from jobpilot.services.job_service import (
     create_job,
     get_job_by_id,
@@ -13,12 +18,29 @@ from jobpilot.services.job_service import (
 
 @pytest.fixture
 def db():
-    session = SessionLocal()
+    engine = create_engine(
+        "sqlite://",
+        connect_args={"check_same_thread": False},
+        poolclass=StaticPool,
+    )
+
+    Base.metadata.create_all(bind=engine)
+
+    TestingSessionLocal = sessionmaker(
+        bind=engine,
+        autoflush=False,
+        expire_on_commit=False,
+    )
+
+    session = TestingSessionLocal()
+
     try:
         yield session
     finally:
         session.rollback()
         session.close()
+        Base.metadata.drop_all(bind=engine)
+        engine.dispose()
 
 
 def test_create_and_retrieve_job(db):
