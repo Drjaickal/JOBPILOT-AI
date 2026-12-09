@@ -1,4 +1,5 @@
 
+
 from PySide6.QtCore import QThread, Signal, Qt
 from PySide6.QtWidgets import (
     QMainWindow,
@@ -16,6 +17,7 @@ from jobpilot.ai.ollama_client import OllamaClient
 from jobpilot.desktop.dashboard import DashboardShell
 from jobpilot.desktop.overview_page import OverviewPage
 from jobpilot.desktop.profile_page import ProfilePage
+from jobpilot.desktop.github_projects_page import GitHubProjectsPage
 
 class AIWorker(QThread):
     finished_result = Signal(str)
@@ -40,7 +42,6 @@ class AIAssistantPage(QWidget):
         super().__init__(parent)
 
         self.setup_ui()
-
     def setup_ui(self):
         layout = QVBoxLayout(self)
         layout.setContentsMargins(4, 4, 4, 4)
@@ -145,6 +146,13 @@ class JobPilotWindow(QMainWindow):
             "Overview",
             self.overview_page,
         )
+        # GitHub Projects
+        self.github_projects_page = GitHubProjectsPage()
+
+        self.dashboard.add_page(
+            "GitHub Projects",
+         self.github_projects_page,
+            )
 
         self.profile_page = ProfilePage()
 
